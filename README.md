@@ -34,6 +34,7 @@ TYRNEX-AI is the local assessment, triage, and reporting runtime. CybSec-AI is t
 
 - [Download TYRNEX-AI Local Runtime Kit](downloads/TYRNEX-AI-Local-Runtime-Kit.zip)
 - [SHA256 checksum](downloads/TYRNEX-AI-Local-Runtime-Kit.zip.sha256)
+- [Defensive Tools update](DEFENSIVE_TOOLS.md)
 
 If GitHub warns that the ZIP is large, use the link above from the repository page or download it from the latest public release when one is published.
 
@@ -66,6 +67,7 @@ Works offline after prep:
 - Host Acquire imports and built-in disk triage logic
 - Cyber Triage / Host Exam over local evidence
 - Reports, timelines, topology, and exports
+- Local email header and phone numbering checks, including cached NANPA references
 - Any scanners or DFIR tools already installed under `tools\`
 
 Needs internet:
@@ -75,6 +77,7 @@ Needs internet:
 - CVE, EPSS, KEV, public threat intel, and enrichment refreshes
 - Optional ZAP/Metasploit installer downloads
 - Downloading a newer public runtime kit
+- Opt-in public domain, DNS and organization lookups; downloading a fresh NANPA reference
 
 ## What TYRNEX-AI Does
 

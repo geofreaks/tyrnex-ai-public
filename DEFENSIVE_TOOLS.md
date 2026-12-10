@@ -1,17 +1,24 @@
 # Defensive Tools update
 
-Available in the updated private/source edition. The protected runtime ZIP
-currently hosted here is unchanged and does not contain this update.
+Included in the [protected runtime ZIP](downloads/TYRNEX-AI-Local-Runtime-Kit.zip)
+built from source revision `33e6706`.
 
-- CyberChef runs on the dashboard PC from a verified local bundle, with no
-  automatic transfer of case evidence.
-- SpiderFoot and BBOT exports can be imported offline as attributed observations.
-- CloudFox AWS inventory is import-only and does not require cloud credentials.
-- Sherlock supports offline CSV import. The separate online check is optional
-  and requires approval for an organization-owned handle.
-- Import-only reports mark risk as **Not assessed** and give evidence-specific
-  follow-up. Imported observations are not counted as vulnerability findings.
+- **Subdomain lookup** uses the prepared Subfinder and dnsx binaries and shows
+  DNS-resolved names first.
+- **Email lookup** checks the provider reference and pasted message headers
+  locally. The opt-in MX, SPF, and DMARC check sends only the displayed domain
+  to Google Public DNS. The mailbox address and headers remain in the browser.
+- **Phone lookup** uses local numbering-plan metadata. The optional NANPA
+  reference update downloads the same public U.S. prefix file for everyone,
+  then matches numbers inside the browser. It does not send digits or identify
+  a subscriber or current carrier.
+- **Organization lookup** is opt-in. **CyberChef** works offline when its
+  verified bundle is prepared. Existing evidence and reports remain available.
 
-Release qualification: 90 checks passed on the offline defensive gate. The
-gate covered local browser operation, imports, case isolation, report integrity
-and exports, and a simulated Sherlock lookup. It did not run live scans.
+The email and phone tools require no additional installation after runtime
+setup. Fresh public lookups and reference downloads require connectivity;
+local header and numbering checks and previously cached prefixes work offline.
+
+Release qualification: 106 checks passed offline from a fresh extraction of
+the protected ZIP, using prepared local tool bundles and simulated network
+responses. No live scans ran during qualification.
