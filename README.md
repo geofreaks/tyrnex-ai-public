@@ -11,6 +11,11 @@ TYRNEX-AI is a local, safe-by-default security assessment dashboard for authoriz
 
 This public repository is the download channel for the protected local runtime kit. It does not contain the private source repository, Git history, private tests, case data, secrets, API keys, raw evidence, or local databases.
 
+The current Local Runtime Kit includes the evidence-integrity comparison fix, the
+detection-coverage evidence distinction, and latest-pair remediation retest fix.
+The ZIP was rebuilt from the committed TYRNEX source and verified from a fresh
+offline extraction before publication.
+
 ## Validation Center companion
 
 The separate Validation Center companion reviews saved TYRNEX case evidence
@@ -22,7 +27,8 @@ live-scan engine.
 
 Extract the [companion ZIP](downloads/TYRNEX-Validation-Center.zip), then open
 `Start Validation Center.cmd` with Python 3.13 installed. Choose a closed TYRNEX
-database with its original case artifacts. This does not replace the full runtime.
+database with its original case artifacts. The companion is optional; the same
+Validation Center fixes are included in the full Local Runtime Kit above.
 
 - **Retest saved evidence** checks the selected pair, including the artifact hashes.
   Missing, changed or reused evidence cannot establish a fix.
@@ -34,8 +40,10 @@ database with its original case artifacts. This does not replace the full runtim
 Offline verification: 31 standalone comparisons from a fresh extraction, including
 browser exports, risk context and database integrity. The focused suite passed
 221 tests using extracted modules with test dependencies. The broader source
-regression passed 607 tests. These checks apply to this companion release and
-its shared code, not a rebuild of the full runtime.
+regression passed 607 tests. The current full runtime rebuild passed 204 focused
+regression tests from a clean checkout, and its relocated protected-kit smoke
+test passed. The one omitted focused test requires a locally installed Playwright
+Chromium executable; no application assertion failed.
 
 ## Platform Support
 
