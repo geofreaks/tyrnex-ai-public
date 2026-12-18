@@ -11,17 +11,21 @@ TYRNEX-AI is a local, safe-by-default security assessment dashboard for authoriz
 
 This public repository is the download channel for the protected local runtime kit. It does not contain the private source repository, Git history, private tests, case data, secrets, API keys, raw evidence, or local databases.
 
-## Validation Center update status
+## Validation Center companion
 
-A source-side update adds saved-evidence remediation reviews, explicit review
-verdict and recorded-check labels, evidence-integrity summaries, related saved
-risk context, and case report integration. The associated governance and
-case-scoped approval review changes also passed the selected offline regression
-suite (551 tests, zero failures).
+The separate Validation Center companion reviews saved TYRNEX case evidence
+without running scanners or changing the source database. It compares before
+and after assessments, shows explicit verdicts, evidence-integrity results,
+related saved risk context, historical review receipts, and exports Markdown
+reports. It is loopback-only, read-only, and contains no command-execution or
+live-scan engine.
 
-This is a development verification notice, not a new public runtime release.
-The protected runtime ZIP and its checksum below are unchanged; the update
-has not been packaged or qualified as a replacement public runtime.
+The companion package was qualified offline from a fresh extraction: 25 saved
+comparison scenarios, historical reports, risk context, desktop/mobile UI,
+export, unchanged database hash, and zero external requests. The broader
+staged-tree regression passed 561 tests. It requires an existing Python 3.13
+installation and a closed TYRNEX case database; it does not download tools or
+replace the full runtime kit.
 
 ## Platform Support
 
@@ -46,6 +50,8 @@ TYRNEX-AI is the local assessment, triage, and reporting runtime. CybSec-AI is t
 
 - [Download TYRNEX-AI Local Runtime Kit](downloads/TYRNEX-AI-Local-Runtime-Kit.zip)
 - [SHA256 checksum](downloads/TYRNEX-AI-Local-Runtime-Kit.zip.sha256)
+- [Download Validation Center companion](downloads/TYRNEX-Validation-Center.zip)
+- [Validation Center SHA256 checksum](downloads/TYRNEX-Validation-Center.zip.sha256)
 - [Defensive Tools update](DEFENSIVE_TOOLS.md)
 
 If GitHub warns that the ZIP is large, use the link above from the repository page or download it from the latest public release when one is published.
