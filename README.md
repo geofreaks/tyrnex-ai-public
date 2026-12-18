@@ -20,12 +20,22 @@ related saved risk context, historical review receipts, and exports Markdown
 reports. It is loopback-only, read-only, and contains no command-execution or
 live-scan engine.
 
-The companion package was qualified offline from a fresh extraction: 25 saved
-comparison scenarios, historical reports, risk context, desktop/mobile UI,
-export, unchanged database hash, and zero external requests. The broader
-staged-tree regression passed 561 tests. It requires an existing Python 3.13
-installation and a closed TYRNEX case database; it does not download tools or
-replace the full runtime kit.
+Extract the [companion ZIP](downloads/TYRNEX-Validation-Center.zip), then open
+`Start Validation Center.cmd` with Python 3.13 installed. Choose a closed TYRNEX
+database with its original case artifacts. This does not replace the full runtime.
+
+- **Retest saved evidence** checks the selected pair, including the artifact hashes.
+  Missing, changed or reused evidence cannot establish a fix.
+- **Retest latest pair** uses the newest saved assessment in the case and the
+  preceding matching finding. It does not fall back to an older successful result.
+- **Detection context** separates expected telemetry from proof of detection.
+  A high-severity finding does not establish that a sensor raised an alert.
+
+Offline verification: 31 standalone comparisons from a fresh extraction, including
+browser exports, risk context and database integrity. The focused suite passed
+221 tests using extracted modules with test dependencies. The broader source
+regression passed 607 tests. These checks apply to this companion release and
+its shared code, not a rebuild of the full runtime.
 
 ## Platform Support
 
@@ -207,6 +217,8 @@ Safe contents:
 - `README.md`
 - `downloads/TYRNEX-AI-Local-Runtime-Kit.zip`
 - `downloads/TYRNEX-AI-Local-Runtime-Kit.zip.sha256`
+- `downloads/TYRNEX-Validation-Center.zip`
+- `downloads/TYRNEX-Validation-Center.zip.sha256`
 
 Not included:
 
