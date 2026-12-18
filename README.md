@@ -11,23 +11,10 @@ TYRNEX-AI is a local, safe-by-default security assessment dashboard for authoriz
 
 This public repository is the download channel for the protected local runtime kit. It does not contain the private source repository, Git history, private tests, case data, secrets, API keys, raw evidence, or local databases.
 
-## Operation Control Center
-
-Open **Operation controls** in the full dashboard to choose a saved-evidence
-review profile for the current case. Defensive, Assessment and Purple Team
-are presets. Changing individual settings can produce a Custom profile.
-Preview compares saved evidence without recording a new review. Other options
-control comparison on selection, expanded evidence, related risk and detection
-context. Verdicts and evidence integrity are always included.
-
-Saved reviews retain their original report settings. The controls do not
-start scans, grant permissions or change schedules. The full kit retains the
-evidence-integrity, detection-context and latest-pair retest fixes.
-
-Release verification: 209 focused offline tests passed using the extracted
-runtime, including all 32 settings combinations, case isolation, report exports
-and desktop and mobile dashboard checks. This covers the review workflows,
-not every optional integration or first-time installation.
+The current Local Runtime Kit includes the evidence-integrity comparison fix, the
+detection-coverage evidence distinction, and latest-pair remediation retest fix.
+The ZIP was rebuilt from the committed TYRNEX source and verified from a fresh
+offline extraction before publication.
 
 ## Validation Center companion
 
@@ -53,8 +40,10 @@ Validation Center fixes are included in the full Local Runtime Kit above.
 Offline verification: 31 standalone comparisons from a fresh extraction, including
 browser exports, risk context and database integrity. The focused suite passed
 221 tests using extracted modules with test dependencies. The broader source
-regression passed 607 tests. These counts refer to the separate companion
-release. Its read-only interface does not edit dashboard preferences.
+regression passed 607 tests. The current full runtime rebuild passed 204 focused
+regression tests from a clean checkout, and its relocated protected-kit smoke
+test passed. The one omitted focused test requires a locally installed Playwright
+Chromium executable; no application assertion failed.
 
 ## Platform Support
 
