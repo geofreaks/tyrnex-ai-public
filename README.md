@@ -11,6 +11,18 @@ TYRNEX-AI is a local, safe-by-default security assessment dashboard for authoriz
 
 This public repository is the download channel for the protected local runtime kit. It does not contain the private source repository, Git history, private tests, case data, secrets, API keys, raw evidence, or local databases.
 
+## Validation Center update status
+
+A source-side update adds saved-evidence remediation reviews, explicit review
+verdict and recorded-check labels, evidence-integrity summaries, related saved
+risk context, and case report integration. The associated governance and
+case-scoped approval review changes also passed the selected offline regression
+suite (551 tests, zero failures).
+
+This is a development verification notice, not a new public runtime release.
+The protected runtime ZIP and its checksum below are unchanged; the update
+has not been packaged or qualified as a replacement public runtime.
+
 ## Platform Support
 
 TYRNEX-AI is currently supported and tested on Windows 10/11. The launchers, first-run setup, tool bootstrap, optional integrations, Host Assessment, Host Acquire, DFIR helpers, and rogue LAN probe workflows are Windows-first. Linux components are contained lab/WSL/VM pieces launched from the Windows workflow. macOS is not a supported runtime today.
