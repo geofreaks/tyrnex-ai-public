@@ -1,7 +1,13 @@
 ﻿UniThorn public release repo
 
+Canonical URL: https://github.com/geofreaks/UniThorn-public
+Current runtime source: 2a8b810 (UniThorn rebrand, report compatibility, and scroll fix)
+The repository rename and documentation refresh do not change the ZIP payloads.
+
 Safe contents:
 - README.md
+- DEFENSIVE_TOOLS.md and docs/ (installation, workflows, and troubleshooting)
+- SECURITY.md and .github/ISSUE_TEMPLATE/ (support and reporting)
 - downloads/UniThorn-Local-Runtime-Kit.zip
 - downloads/UniThorn-Local-Runtime-Kit.zip.sha256
 - downloads/UniThorn-Validation-Center.zip

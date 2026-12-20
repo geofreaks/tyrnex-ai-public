@@ -2,6 +2,14 @@
 !README.md
 !DEFENSIVE_TOOLS.md
 !PUBLIC_RELEASE_NOTES.txt
+!SECURITY.md
+!docs/
+!docs/INSTALL.md
+!docs/WORKFLOWS.md
+!docs/TROUBLESHOOTING.md
+!.github/
+!.github/ISSUE_TEMPLATE/
+!.github/ISSUE_TEMPLATE/runtime-support.md
 !downloads/
 !downloads/UniThorn-Local-Runtime-Kit.zip
 !downloads/UniThorn-Local-Runtime-Kit.zip.sha256
