@@ -13,6 +13,8 @@ This public repository is the download channel for the protected local runtime k
 
 **[Downloads](#downloads) · [Install and prepare for offline use](docs/INSTALL.md) · [Feature guide and walkthroughs](docs/WORKFLOWS.md) · [Troubleshooting](docs/TROUBLESHOOTING.md)**
 
+**Dashboard version notice:** The current runtime ZIP predates the latest case-switching and reporting fixes. [Read the known limitations](PUBLIC_RELEASE_NOTES.txt) before reviewing multiple cases or using the kit offline.
+
 ## Platform Support
 
 UniThorn is currently supported and tested on Windows 10/11. The launchers, first-run setup, tool bootstrap, optional integrations, Host Assessment, Host Acquire, DFIR helpers, and rogue LAN probe workflows are Windows-first. Linux components are contained lab/WSL/VM pieces launched from the Windows workflow. macOS is not a supported runtime today.
