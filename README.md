@@ -1,9 +1,9 @@
-﻿# TYRNEX-AI Public Runtime
+﻿# UniThorn Public Runtime
 
 **Autonomous Security Intelligence**  
-Discover. Validate. Defend.
+Defensive Thorns for Cyber Threats.
 
-TYRNEX-AI is a local, safe-by-default security assessment dashboard for authorized testing. It helps you discover assets, review exposure, analyze evidence, build timelines, map findings to security frameworks, and produce remediation-ready reports.
+UniThorn is a local, safe-by-default security assessment dashboard for authorized testing. It helps you discover assets, review exposure, analyze evidence, build timelines, map findings to security frameworks, and produce remediation-ready reports.
 
 **Best for:** home labs, small-business security reviews, blue-team triage, defensive validation, evidence review, and local-first cyber assessments.
 
@@ -11,43 +11,9 @@ TYRNEX-AI is a local, safe-by-default security assessment dashboard for authoriz
 
 This public repository is the download channel for the protected local runtime kit. It does not contain the private source repository, Git history, private tests, case data, secrets, API keys, raw evidence, or local databases.
 
-The current Local Runtime Kit includes the evidence-integrity comparison fix, the
-detection-coverage evidence distinction, and latest-pair remediation retest fix.
-The ZIP was rebuilt from the committed TYRNEX source and verified from a fresh
-offline extraction before publication.
-
-## Validation Center companion
-
-The separate Validation Center companion reviews saved TYRNEX case evidence
-without running scanners or changing the source database. It compares before
-and after assessments, shows explicit verdicts, evidence-integrity results,
-related saved risk context, historical review receipts, and exports Markdown
-reports. It is loopback-only, read-only, and contains no command-execution or
-live-scan engine.
-
-Extract the [companion ZIP](downloads/TYRNEX-Validation-Center.zip), then open
-`Start Validation Center.cmd` with Python 3.13 installed. Choose a closed TYRNEX
-database with its original case artifacts. The companion is optional; the same
-Validation Center fixes are included in the full Local Runtime Kit above.
-
-- **Retest saved evidence** checks the selected pair, including the artifact hashes.
-  Missing, changed or reused evidence cannot establish a fix.
-- **Retest latest pair** uses the newest saved assessment in the case and the
-  preceding matching finding. It does not fall back to an older successful result.
-- **Detection context** separates expected telemetry from proof of detection.
-  A high-severity finding does not establish that a sensor raised an alert.
-
-Offline verification: 31 standalone comparisons from a fresh extraction, including
-browser exports, risk context and database integrity. The focused suite passed
-221 tests using extracted modules with test dependencies. The broader source
-regression passed 607 tests. The current full runtime rebuild passed 204 focused
-regression tests from a clean checkout, and its relocated protected-kit smoke
-test passed. The one omitted focused test requires a locally installed Playwright
-Chromium executable; no application assertion failed.
-
 ## Platform Support
 
-TYRNEX-AI is currently supported and tested on Windows 10/11. The launchers, first-run setup, tool bootstrap, optional integrations, Host Assessment, Host Acquire, DFIR helpers, and rogue LAN probe workflows are Windows-first. Linux components are contained lab/WSL/VM pieces launched from the Windows workflow. macOS is not a supported runtime today.
+UniThorn is currently supported and tested on Windows 10/11. The launchers, first-run setup, tool bootstrap, optional integrations, Host Assessment, Host Acquire, DFIR helpers, and rogue LAN probe workflows are Windows-first. Linux components are contained lab/WSL/VM pieces launched from the Windows workflow. macOS is not a supported runtime today.
 
 ## Why People Use It
 
@@ -62,23 +28,27 @@ TYRNEX-AI is currently supported and tested on Windows 10/11. The launchers, fir
 - [CybSec-AI Community](https://github.com/geofreaks/cybsec-ai-community) is the public home for the web-based defensive AI workbench, including beta feedback, docs, roadmap, and safe issue reporting.
 - Hosted CybSec-AI beta: https://www.cybsec-ai.com/
 
-TYRNEX-AI is the local assessment, triage, and reporting runtime. CybSec-AI is the companion AI/analyzer workbench. They can exchange exported evidence and reports, but this TYRNEX-AI runtime does not require CybSec-AI to install or run.
+UniThorn is the local assessment, triage, and reporting runtime. CybSec-AI is the companion AI/analyzer workbench. They can exchange exported evidence and reports, but this UniThorn runtime does not require CybSec-AI to install or run.
 
 ## Download
 
-- [Download TYRNEX-AI Local Runtime Kit](downloads/TYRNEX-AI-Local-Runtime-Kit.zip)
-- [SHA256 checksum](downloads/TYRNEX-AI-Local-Runtime-Kit.zip.sha256)
-- [Download Validation Center companion](downloads/TYRNEX-Validation-Center.zip)
-- [Validation Center SHA256 checksum](downloads/TYRNEX-Validation-Center.zip.sha256)
+- [Download UniThorn Local Runtime Kit](downloads/UniThorn-Local-Runtime-Kit.zip)
+- [SHA256 checksum](downloads/UniThorn-Local-Runtime-Kit.zip.sha256)
+- [Download the standalone Validation Center](downloads/UniThorn-Validation-Center.zip)
+- [Validation Center SHA256 checksum](downloads/UniThorn-Validation-Center.zip.sha256)
 - [Defensive Tools update](DEFENSIVE_TOOLS.md)
+
+The standalone Validation Center reviews saved case evidence without running scans
+or modifying the case database. Extract it and open `Start Validation Center.cmd`
+with Python 3.13 installed.
 
 If GitHub warns that the ZIP is large, use the link above from the repository page or download it from the latest public release when one is published.
 
 ## Quick Start
 
-1. Download and extract `TYRNEX-AI-Local-Runtime-Kit.zip`.
+1. Download and extract `UniThorn-Local-Runtime-Kit.zip`.
 2. Double-click `Run This First.cmd`.
-3. After setup, use `Start TYRNEX-AI.cmd`.
+3. After setup, use `Start UniThorn.cmd`.
 4. Open the dashboard URL printed by the launcher. Local-only runs use `http://127.0.0.1:8765`; LAN/all-interface runs use `https://<LAN-IP>:8765`.
 
 The first-run setup creates a local `.venv`, installs runtime dependencies, checks the protected runtime, and can bootstrap supported free tools into the kit's own `tools` folder. If the PC has no matching Python, it downloads the CPython build version recorded in runtime-python.json into `.runtime\python` inside the kit. If the kit is moved between Windows PCs and `.venv` points to the old machine or the wrong bytecode version, the launchers rebuild it.
@@ -94,7 +64,7 @@ Best offline prep:
 3. Run `Install All Tools.cmd` if you want scanner/DFIR tools available offline.
 4. Run `Check Optional Integrations.cmd` and confirm required tools are green.
 5. Copy the entire prepared folder to USB or the offline machine, including `.venv`, `.runtime`, `tools`, and `data` if you want that local case history.
-6. Launch offline with `Start TYRNEX-AI.cmd`.
+6. Launch offline with `Start UniThorn.cmd`.
 
 Works offline after prep:
 
@@ -103,7 +73,6 @@ Works offline after prep:
 - Host Acquire imports and built-in disk triage logic
 - Cyber Triage / Host Exam over local evidence
 - Reports, timelines, topology, and exports
-- Local email header and phone numbering checks, including cached NANPA references
 - Any scanners or DFIR tools already installed under `tools\`
 
 Needs internet:
@@ -113,9 +82,8 @@ Needs internet:
 - CVE, EPSS, KEV, public threat intel, and enrichment refreshes
 - Optional ZAP/Metasploit installer downloads
 - Downloading a newer public runtime kit
-- Opt-in public domain, DNS and organization lookups; downloading a fresh NANPA reference
 
-## What TYRNEX-AI Does
+## What UniThorn Does
 
 - **Discover** authorized hosts, services, web endpoints, and attack surface.
 - **Findings** normalize scanner, host, web, cloud, code, and evidence results.
@@ -128,7 +96,7 @@ Needs internet:
 
 ## Safety Model
 
-Use TYRNEX-AI only on systems you own or are explicitly authorized to assess.
+Use UniThorn only on systems you own or are explicitly authorized to assess.
 
 The public runtime is designed around safe assessment workflows:
 
@@ -159,24 +127,24 @@ You can also run:
 
 OWASP ZAP adapters use the installed ZAP application, Java runtime and Automation Framework add-ons for bounded baseline/active scans. Run tools\bin\zap-baseline.py.cmd --check to verify startup prerequisites. Full active scans require explicit authorization. Scanner presence alone is not scan readiness.
 
-Metasploit is optional and may require Administrator rights on Windows. The integration script checks common install locations, tries supported package IDs when available, and can fall back to Rapid7's official Windows MSI flow. Once installed or linked, TYRNEX-AI uses it for check-only validation workflows.
+Metasploit is optional and may require Administrator rights on Windows. The integration script checks common install locations, tries supported package IDs when available, and can fall back to Rapid7's official Windows MSI flow. Once installed or linked, UniThorn uses it for check-only validation workflows.
 
 ## Share / Star
 
-If TYRNEX-AI helps your lab or security review workflow:
+If UniThorn helps your lab or security review workflow:
 
 - Star this repository so others can find it.
-- Share the public runtime link: https://github.com/geofreaks/tyrnex-ai-public
+- Share the public runtime link: https://github.com/geofreaks/unithorn-ai-public
 - Open an issue with safe feedback, bugs, packaging notes, or feature requests.
 
 Please do not post secrets, real customer evidence, private logs, or exploit targets in public issues.
 
 ## Local Data
 
-TYRNEX-AI stores case data locally inside the extracted kit:
+UniThorn stores case data locally inside the extracted kit:
 
 ```text
-data\TYRNEX-AI.db
+data\UniThorn.db
 data\cases\<case-key>\
 tools\
 ```
@@ -191,7 +159,7 @@ No local software distribution can be impossible to inspect or reverse engineer.
 
 ## Updating
 
-The public runtime does not pull from the private TYRNEX-AI repository. New versions are published here as refreshed runtime-kit downloads.
+The public runtime does not pull from the private UniThorn repository. New versions are published here as refreshed runtime-kit downloads.
 
 To update:
 
@@ -206,7 +174,7 @@ From the extracted kit folder:
 
 ```powershell
 .\Run This First.cmd
-.\Start TYRNEX-AI.cmd
+.\Start UniThorn.cmd
 .\Install All Tools.cmd
 .\Check Optional Integrations.cmd
 ```
@@ -214,8 +182,8 @@ From the extracted kit folder:
 Advanced users can run:
 
 ```powershell
-.\.venv\Scripts\python.exe -m tyrnex_ai.cli doctor
-.\.venv\Scripts\python.exe -m tyrnex_ai.cli dashboard --db .\data\TYRNEX-AI.db --host 127.0.0.1 --port 8765 --open
+.\.venv\Scripts\python.exe -m unithorn_ai.cli doctor
+.\.venv\Scripts\python.exe -m unithorn_ai.cli dashboard --db .\data\UniThorn.db --host 127.0.0.1 --port 8765 --open
 ```
 
 ## Public Release Contents
@@ -223,14 +191,12 @@ Advanced users can run:
 Safe contents:
 
 - `README.md`
-- `downloads/TYRNEX-AI-Local-Runtime-Kit.zip`
-- `downloads/TYRNEX-AI-Local-Runtime-Kit.zip.sha256`
-- `downloads/TYRNEX-Validation-Center.zip`
-- `downloads/TYRNEX-Validation-Center.zip.sha256`
+- `downloads/UniThorn-Local-Runtime-Kit.zip`
+- `downloads/UniThorn-Local-Runtime-Kit.zip.sha256`
 
 Not included:
 
-- Private TYRNEX-AI source tree
+- Private UniThorn source tree
 - Private Git history
 - Developer tests
 - `.env` files or API keys

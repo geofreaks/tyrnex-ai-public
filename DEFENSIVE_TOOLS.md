@@ -1,7 +1,6 @@
 # Defensive Tools update
 
-Included in the [protected runtime ZIP](downloads/TYRNEX-AI-Local-Runtime-Kit.zip)
-built from source revision `33e6706`.
+Included in the [UniThorn protected runtime ZIP](downloads/UniThorn-Local-Runtime-Kit.zip).
 
 - **Subdomain lookup** uses the prepared Subfinder and dnsx binaries and shows
   DNS-resolved names first.

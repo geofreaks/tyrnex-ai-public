@@ -1,14 +1,14 @@
-﻿TYRNEX-AI public release repo
+﻿UniThorn public release repo
 
 Safe contents:
 - README.md
-- downloads/TYRNEX-AI-Local-Runtime-Kit.zip
-- downloads/TYRNEX-AI-Local-Runtime-Kit.zip.sha256
-- downloads/TYRNEX-Validation-Center.zip
-- downloads/TYRNEX-Validation-Center.zip.sha256
+- downloads/UniThorn-Local-Runtime-Kit.zip
+- downloads/UniThorn-Local-Runtime-Kit.zip.sha256
+- downloads/UniThorn-Validation-Center.zip
+- downloads/UniThorn-Validation-Center.zip.sha256
 
 Do not add:
-- tyrnex_ai source
+- unithorn_ai source
 - .git from the private repo
 - data/cases
 - .env or API keys
