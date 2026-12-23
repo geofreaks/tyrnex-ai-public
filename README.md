@@ -1,9 +1,5 @@
 ﻿# UniThorn Public Runtime
 
-<p align="center">
-  <img src="assets/unithorn-logo.jpg" alt="UniThorn" width="900">
-</p>
-
 **Autonomous Security Intelligence**  
 Defensive Thorns for Cyber Threats.
 
