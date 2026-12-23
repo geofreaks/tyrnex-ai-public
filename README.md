@@ -11,10 +11,6 @@ UniThorn is a local, safe-by-default security assessment dashboard for authorize
 
 This public repository is the download channel for the protected local runtime kit. It does not contain the private source repository, Git history, private tests, case data, secrets, API keys, raw evidence, or local databases.
 
-**[Downloads](#downloads) · [Install and prepare for offline use](docs/INSTALL.md) · [Feature guide and walkthroughs](docs/WORKFLOWS.md) · [Troubleshooting](docs/TROUBLESHOOTING.md)**
-
-**Dashboard version notice:** The current runtime ZIP predates the latest case-switching and reporting fixes. [Read the known limitations](PUBLIC_RELEASE_NOTES.txt) before reviewing multiple cases or using the kit offline.
-
 ## Platform Support
 
 UniThorn is currently supported and tested on Windows 10/11. The launchers, first-run setup, tool bootstrap, optional integrations, Host Assessment, Host Acquire, DFIR helpers, and rogue LAN probe workflows are Windows-first. Linux components are contained lab/WSL/VM pieces launched from the Windows workflow. macOS is not a supported runtime today.
@@ -34,27 +30,18 @@ UniThorn is currently supported and tested on Windows 10/11. The launchers, firs
 
 UniThorn is the local assessment, triage, and reporting runtime. CybSec-AI is the companion AI/analyzer workbench. They can exchange exported evidence and reports, but this UniThorn runtime does not require CybSec-AI to install or run.
 
-<a id="download"></a>
-
-## Downloads
+## Download
 
 - [Download UniThorn Local Runtime Kit](downloads/UniThorn-Local-Runtime-Kit.zip)
 - [SHA256 checksum](downloads/UniThorn-Local-Runtime-Kit.zip.sha256)
-- [Download the standalone Validation Center](downloads/UniThorn-Validation-Center.zip)
-- [Validation Center SHA256 checksum](downloads/UniThorn-Validation-Center.zip.sha256)
-- [Defensive Tools update](DEFENSIVE_TOOLS.md)
 
-The standalone Validation Center reviews saved case evidence without running scans
-or modifying the case database. Extract it and open `Start Validation Center.cmd`
-with Python 3.13 installed.
-
-Use the [latest GitHub release](https://github.com/geofreaks/UniThorn-public/releases/latest) for direct ZIP and checksum downloads, or choose **Download raw file** on the file pages above. Compare SHA-256 before extracting. GitHub's **Code > Download ZIP** includes the repository, not the extracted application.
+If GitHub warns that the ZIP is large, use the link above from the repository page or download it from the latest public release when one is published.
 
 ## Quick Start
 
 1. Download and extract `UniThorn-Local-Runtime-Kit.zip`.
 2. Double-click `Run This First.cmd`.
-3. After setup, use `Start UniThorn.cmd`, or follow the [loopback startup instructions](docs/INSTALL.md#start-the-dashboard) for local-only access.
+3. After setup, use `Start UniThorn.cmd`.
 4. Open the dashboard URL printed by the launcher. Local-only runs use `http://127.0.0.1:8765`; LAN/all-interface runs use `https://<LAN-IP>:8765`.
 
 The first-run setup creates a local `.venv`, installs runtime dependencies, checks the protected runtime, and can bootstrap supported free tools into the kit's own `tools` folder. If the PC has no matching Python, it downloads the CPython build version recorded in runtime-python.json into `.runtime\python` inside the kit. If the kit is moved between Windows PCs and `.venv` points to the old machine or the wrong bytecode version, the launchers rebuild it.
@@ -116,7 +103,7 @@ The public runtime is designed around safe assessment workflows:
 Run:
 
 ```powershell
-& '.\Install All Tools.cmd'
+.\Install All Tools.cmd
 ```
 
 This installs or links bootstrap-supported tools when possible. Already-present tools are skipped.
@@ -126,9 +113,9 @@ The bootstrap-supported DFIR set includes WinPmem, Hayabusa, Chainsaw, Volatilit
 You can also run:
 
 ```powershell
-& '.\Check Optional Integrations.cmd'
-& '.\Install OWASP ZAP Integration.cmd'
-& '.\Install Metasploit Integration.cmd'
+.\Check Optional Integrations.cmd
+.\Install OWASP ZAP Integration.cmd
+.\Install Metasploit Integration.cmd
 ```
 
 OWASP ZAP adapters use the installed ZAP application, Java runtime and Automation Framework add-ons for bounded baseline/active scans. Run tools\bin\zap-baseline.py.cmd --check to verify startup prerequisites. Full active scans require explicit authorization. Scanner presence alone is not scan readiness.
@@ -140,8 +127,8 @@ Metasploit is optional and may require Administrator rights on Windows. The inte
 If UniThorn helps your lab or security review workflow:
 
 - Star this repository so others can find it.
-- Share the [UniThorn public runtime](https://github.com/geofreaks/UniThorn-public).
-- Use [GitHub Issues](https://github.com/geofreaks/UniThorn-public/issues) for safe feedback, packaging notes, or feature requests. See [Security](SECURITY.md) for private vulnerability reporting.
+- Share the [UniThorn public runtime link](https://github.com/geofreaks/UniThorn-public).
+- Open an issue with safe feedback, bugs, packaging notes, or feature requests.
 
 Please do not post secrets, real customer evidence, private logs, or exploit targets in public issues.
 
@@ -179,10 +166,10 @@ To update:
 From the extracted kit folder:
 
 ```powershell
-& '.\Run This First.cmd'
-& '.\Start UniThorn.cmd'
-& '.\Install All Tools.cmd'
-& '.\Check Optional Integrations.cmd'
+.\Run This First.cmd
+.\Start UniThorn.cmd
+.\Install All Tools.cmd
+.\Check Optional Integrations.cmd
 ```
 
 Advanced users can run:
@@ -199,8 +186,6 @@ Safe contents:
 - `README.md`
 - `downloads/UniThorn-Local-Runtime-Kit.zip`
 - `downloads/UniThorn-Local-Runtime-Kit.zip.sha256`
-- `downloads/UniThorn-Validation-Center.zip`
-- `downloads/UniThorn-Validation-Center.zip.sha256`
 
 Not included:
 

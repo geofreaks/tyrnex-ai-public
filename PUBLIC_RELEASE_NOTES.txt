@@ -1,36 +1,9 @@
 ﻿UniThorn public release repo
 
-Canonical URL: https://github.com/geofreaks/UniThorn-public
-Current runtime source: 2a8b810 (UniThorn rebrand, report compatibility, and scroll fix)
-
-2026-12-20 | Dashboard and offline status
-
-This is a documentation update. Neither downloadable ZIP was replaced.
-The bundled dashboard predates the following fixes in the source repository:
-
-- Case changes clear the note editor, review and previous totals even when a
-  refresh fails. In the packaged dashboard, finish or cancel edits before
-  switching cases. If a refresh fails, do not rely on the displayed case
-  totals or review until the selected case has reloaded successfully.
-- Background refresh preserves unsaved remediation fields in the same case.
-  In the current download, save edits promptly and verify them after reload.
-- Case reports separate actionable findings from informational observations,
-  mark incomplete coverage, and allow the full recommendation list to expand.
-  The absence of a warning in an older report does not establish full coverage.
-
-Offline portability: testing on an already prepared Windows PC does not
-establish that the ZIP can start on a clean disconnected PC. First-run setup
-may require downloads. The standalone Validation Center is a separate package,
-not a patch for the main dashboard.
-
 Safe contents:
 - README.md
-- DEFENSIVE_TOOLS.md and docs/ (installation, workflows, and troubleshooting)
-- SECURITY.md and .github/ISSUE_TEMPLATE/ (support and reporting)
 - downloads/UniThorn-Local-Runtime-Kit.zip
 - downloads/UniThorn-Local-Runtime-Kit.zip.sha256
-- downloads/UniThorn-Validation-Center.zip
-- downloads/UniThorn-Validation-Center.zip.sha256
 
 Do not add:
 - unithorn_ai source
